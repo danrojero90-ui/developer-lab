@@ -33,3 +33,16 @@ https://danrojero.com/
 ## Project Started
 
 December 30, 2026
+
+## Development Progress
+
+- [x] Phase 1: Development Environment Setup
+- [ ] Phase 2: Git, GitHub and Version Control
+- [ ] Phase 3: JavaScript and TypeScript
+- [ ] Phase 4: React and Next.js
+- [ ] Phase 5: Backend Development
+- [ ] Phase 6: Databases and Authentication
+- [ ] Phase 7: Mobile Application Development
+- [ ] Phase 8: AI Integration and Automation
+- [ ] Phase 9: Testing and Deployment
+- [ ] Phase 10: Portfolio and Career Development
